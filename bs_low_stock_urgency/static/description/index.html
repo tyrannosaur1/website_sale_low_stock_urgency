@@ -1,52 +1,76 @@
-<div style="margin:0 0 26px">
-<img src="screenshot_1.png" alt="" style="display:block;width:100%;border:1px solid #e7e3e5;border-radius:10px;margin:0 0 14px">
-<img src="screenshot_2.png" alt="" style="display:block;width:100%;border:1px solid #e7e3e5;border-radius:10px">
-</div>
 <div style="max-width:880px;margin:0 auto;padding:8px 4px 24px;color:#2b2b2b;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;line-height:1.65">
 <div style="font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#017E84;font-weight:600">Odoo &#183; Website / eCommerce</div>
-<div style="font-size:38px;line-height:1.2;margin:10px 0 14px;font-weight:700">Low Stock Urgency Badges</div>
-<div style="font-size:18px;color:#6b6b6b;margin:0 0 20px;max-width:660px">When two of something are left, the shop should say so &mdash; quietly, in the same place on every page, and without repeating the stock line the customer has already read.</div>
+<h2 style="font-size:34px;line-height:1.2;margin:8px 0 10px;font-weight:700">Low Stock Urgency Badges</h2>
+<h3 style="font-size:18px;font-weight:400;color:#555;margin:0 0 18px">Show a configurable low stock or scarcity badge on your Odoo product page, shop grid and cart when a variant's sellable quantity runs low.</h3>
+<p style="font-size:14px;color:#3f3f3f;margin:8px 0">When only a few units of a product are left, shoppers cannot tell until they reach the cart or checkout. This Odoo module adds a low stock badge to the places where the buying decision happens — the product page, the shop grid and the cart — using the variant's sellable quantity and a threshold you control. The message can be a simple scarcity line such as "Only 3 left" or an urgent "Last few", and it is worded per website and fully translatable.</p>
 
-<div style="margin:0 0 4px"><span style="display:inline-block;font-size:12.5px;padding:5px 12px;border-radius:999px;background:#faf7f8;border:1px solid #e7e3e5;color:#524a4f;margin:0 8px 8px 0;white-space:nowrap">website_sale_stock</span><span style="display:inline-block;font-size:12.5px;padding:5px 12px;border-radius:999px;background:#faf7f8;border:1px solid #e7e3e5;color:#524a4f;margin:0 8px 8px 0;white-space:nowrap">Product &#183; category &#183; website</span><span style="display:inline-block;font-size:12.5px;padding:5px 12px;border-radius:999px;background:#faf7f8;border:1px solid #e7e3e5;color:#524a4f;margin:0 8px 8px 0;white-space:nowrap">OPL-1</span></div>
+<div style="margin:14px 0 4px"><span style="display:inline-block;font-size:12.5px;padding:5px 12px;border-radius:999px;background:#faf7f8;border:1px solid #e7e3e5;color:#524a4f;margin:0 8px 8px 0;white-space:nowrap">Product &#183; category &#183; website thresholds</span><span style="display:inline-block;font-size:12.5px;padding:5px 12px;border-radius:999px;background:#faf7f8;border:1px solid #e7e3e5;color:#524a4f;margin:0 8px 8px 0;white-space:nowrap">Translatable badge text</span><span style="display:inline-block;font-size:12.5px;padding:5px 12px;border-radius:999px;background:#faf7f8;border:1px solid #e7e3e5;color:#524a4f;margin:0 8px 8px 0;white-space:nowrap">OPL-1</span></div>
 
-<div style="display:flex;flex-wrap:wrap;gap:16px;margin:36px 0 8px">
-<div style="flex:1 1 220px;min-width:200px;border:1px solid #e7e3e5;border-radius:10px;padding:20px;background:#fff"><div style="font-size:15px;font-weight:600;margin:0 0 6px">The sellable number</div><div style="font-size:13.5px;color:#6b6b6b">Ten on the shelf with eight already promised is two left, and that is what the badge says. On-hand stock is not the number a customer can buy.</div></div>
-<div style="flex:1 1 220px;min-width:200px;border:1px solid #e7e3e5;border-radius:10px;padding:20px;background:#fff"><div style="font-size:15px;font-weight:600;margin:0 0 6px">One rule, three surfaces</div><div style="font-size:13.5px;color:#6b6b6b">Product page, shop grid and cart all read the same threshold and the same sentence, so a customer never sees two different counts for one product.</div></div>
-<div style="flex:1 1 220px;min-width:200px;border:1px solid #e7e3e5;border-radius:10px;padding:20px;background:#fff"><div style="font-size:15px;font-weight:600;margin:0 0 6px">An urgent second wording</div><div style="font-size:13.5px;color:#6b6b6b">A tighter threshold can switch the badge to a second sentence &mdash; a number at five, just "Last few" at two.</div></div>
+<div style="display:flex;flex-wrap:wrap;gap:16px;margin:28px 0 8px">
+<div style="flex:1 1 220px;min-width:200px;border:1px solid #e7e3e5;border-radius:10px;padding:18px;background:#fff"><div style="font-size:15px;font-weight:600;margin:0 0 6px">Sellable quantity, not on-hand</div><div style="font-size:13.5px;color:#6b6b6b">Ten on the shelf with eight already reserved is two left. The badge reads the variant's sellable quantity, the number the shop can still promise.</div></div>
+<div style="flex:1 1 220px;min-width:200px;border:1px solid #e7e3e5;border-radius:10px;padding:18px;background:#fff"><div style="font-size:15px;font-weight:600;margin:0 0 6px">One rule, three surfaces</div><div style="font-size:13.5px;color:#6b6b6b">Product page, shop grid and cart read the same threshold and the same wording, so a customer never sees two different counts for one product.</div></div>
+<div style="flex:1 1 220px;min-width:200px;border:1px solid #e7e3e5;border-radius:10px;padding:18px;background:#fff"><div style="font-size:15px;font-weight:600;margin:0 0 6px">An urgent second wording</div><div style="font-size:13.5px;color:#6b6b6b">A tighter urgent threshold can switch the badge to a second sentence — a number at five, just "Last few" at two.</div></div>
 </div>
 
-<div style="font-size:22px;font-weight:700;margin:52px 0 4px">Where the threshold comes from</div>
-<div style="font-size:14px;color:#3f3f3f;margin-top:10px">One number, in three places. A value of <strong>0</strong> is not "off"; it is "ask the next place".</div>
-<table style="width:100%;border-collapse:collapse;font-size:14px;margin-top:10px"><tbody>
-<tr><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5;background:#faf7f8;font-weight:600;color:#524a4f;width:34%">Product</td><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5">On the product form under <em>Sales &#8250; Website Low Stock Badge</em>. Wins whenever it is above zero.</td></tr>
-<tr><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5;background:#faf7f8;font-weight:600;color:#524a4f;width:34%">Public category</td><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5">On <em>Website &#8250; Configuration &#8250; Product Categories</em>. The nearest category with a value answers; its parents are next, then the site.</td></tr>
-<tr><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5;background:#faf7f8;font-weight:600;color:#524a4f;width:34%">Website</td><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5">On the website form, under <em>Low Stock Badge</em>. Also holds the two sentences and the urgent threshold.</td></tr>
-</tbody></table>
+<h3 style="font-size:22px;font-weight:700;margin:36px 0 10px">Screenshots</h3>
+<figure style="margin:0 0 16px">
+<img src="screenshot_1.png" alt="Low stock badge on the Odoo product page" style="display:block;width:100%;border:1px solid #e7e3e5;border-radius:10px">
+<figcaption style="font-size:13px;color:#6b6b6b;margin-top:8px">An urgent "Last few" badge on the product page, right above the quantity selector and Add to cart.</figcaption>
+</figure>
+<figure style="margin:0 0 16px">
+<img src="screenshot_2.png" alt="Low stock badges on the shop grid" style="display:block;width:100%;border:1px solid #e7e3e5;border-radius:10px">
+<figcaption style="font-size:13px;color:#6b6b6b;margin-top:8px">Scarcity badges on the shop tiles: "Only 8 left", "Last few" and "Only 4 left", each from its own threshold.</figcaption>
+</figure>
 
-<div style="font-size:22px;font-weight:700;margin:48px 0 4px">What a customer sees</div>
-<div style="display:flex;flex-wrap:wrap;gap:0 28px;margin-top:6px">
-<div style="flex:1 1 300px;min-width:260px;font-size:14px;padding:8px 0"><span style="color:#017E84;font-weight:700;margin-right:9px">&#10003;</span>On the product page the badge sits under the availability line, from the same variant information the page already renders</div>
-<div style="flex:1 1 300px;min-width:260px;font-size:14px;padding:8px 0"><span style="color:#017E84;font-weight:700;margin-right:9px">&#10003;</span>On the shop grid it appears under the product name, on the tile whose first variant is low</div>
-<div style="flex:1 1 300px;min-width:260px;font-size:14px;padding:8px 0"><span style="color:#017E84;font-weight:700;margin-right:9px">&#10003;</span>In the cart each line states its own variant's count, so two sizes of one product can show two different numbers</div>
-<div style="flex:1 1 300px;min-width:260px;font-size:14px;padding:8px 0"><span style="color:#017E84;font-weight:700;margin-right:9px">&#10003;</span>The sentence is per website and translatable; <strong>{qty}</strong> is replaced with the number, and the urgent sentence may leave it out</div>
+<h3 style="font-size:22px;font-weight:700;margin:36px 0 10px">Key Features</h3>
+<ul style="list-style:none;padding:0;margin:6px 0;font-size:14px">
+<li style="padding:6px 0"><span style="color:#017E84;font-weight:700;margin-right:8px">&#10003;</span><strong>Product page badge.</strong> The badge sits under the availability area, driven by the same combination information the page already uses for the variant being displayed.</li>
+<li style="padding:6px 0"><span style="color:#017E84;font-weight:700;margin-right:8px">&#10003;</span><strong>Shop grid badge.</strong> Low variants get a scarcity line under the product name on the shop and category tiles.</li>
+<li style="padding:6px 0"><span style="color:#017E84;font-weight:700;margin-right:8px">&#10003;</span><strong>Cart badges per line.</strong> Each cart line reads its own variant's sellable quantity, so two sizes of one product can show two different numbers.</li>
+<li style="padding:6px 0"><span style="color:#017E84;font-weight:700;margin-right:8px">&#10003;</span><strong>Threshold at three levels.</strong> Set the number on a product, on a public product category (nearest category first, then its parents) or on the website as the site-wide default. A product's own value wins whenever it is above zero.</li>
+<li style="padding:6px 0"><span style="color:#017E84;font-weight:700;margin-right:8px">&#10003;</span><strong>Regular and urgent wording.</strong> The regular text accepts a {qty} placeholder; a separate urgent threshold and text let the badge switch to "Last few" without a number when stock drops further.</li>
+<li style="padding:6px 0"><span style="color:#017E84;font-weight:700;margin-right:8px">&#10003;</span><strong>Per-website, translatable sentences.</strong> Badge texts live on the website record and can be translated into every shop language. Leave them empty to use the built-in defaults.</li>
+<li style="padding:6px 0"><span style="color:#017E84;font-weight:700;margin-right:8px">&#10003;</span><strong>Quiet where it should be.</strong> Products whose stock is not tracked, archived products, products not for sale, quantities of zero or below, and quantities above the threshold never get a badge.</li>
+<li style="padding:6px 0"><span style="color:#017E84;font-weight:700;margin-right:8px">&#10003;</span><strong>No duplicate stock message.</strong> If the configured badge would repeat the shop's own availability sentence word for word (ignoring case, spacing and a trailing period), the badge is dropped instead of printed twice.</li>
+<li style="padding:6px 0"><span style="color:#017E84;font-weight:700;margin-right:8px">&#10003;</span><strong>Zero means inherit, not hide.</strong> A threshold of 0 hands the question to the next level: product, then category, then website. If every level is 0, no badge is rendered at all.</li>
+</ul>
+
+<h3 style="font-size:22px;font-weight:700;margin:36px 0 10px">How It Works</h3>
+<ol style="font-size:14px;color:#3f3f3f;margin:8px 0 8px 20px;padding:0">
+<li style="padding:5px 0">Install the module. It depends on <em>website_sale</em> and <em>website_sale_stock</em>.</li>
+<li style="padding:5px 0">Set a threshold on a product form under <em>Sales &#8250; Website Low Stock Badge</em>, on a public product category, or on the website form under <em>Low Stock Badge</em>.</li>
+<li style="padding:5px 0">Optionally set the urgent threshold and edit the two badge texts on the website form, using <strong>{qty}</strong> where the sellable number should appear.</li>
+<li style="padding:5px 0">When a variant's sellable quantity is above zero and at or below the resolved threshold, the badge appears on the product page, the shop grid tile and the cart line.</li>
+<li style="padding:5px 0">At or below the urgent threshold, the urgent text is shown in place of the regular one.</li>
+</ol>
+
+<h3 style="font-size:22px;font-weight:700;margin:36px 0 10px">Frequently Asked Questions</h3>
+<div style="font-size:14px;color:#3f3f3f;margin:8px 0">
+<p style="margin:10px 0 2px"><strong>How does Odoo calculate low stock for this badge?</strong></p>
+<p style="margin:0 0 8px">It uses the variant's sellable quantity (free quantity), not the on-hand count. Units already reserved for other orders are excluded, so the badge only quotes stock the shop can still sell. A quantity of zero or less shows no badge because the normal out-of-stock message already covers the product.</p>
+<p style="margin:10px 0 2px"><strong>Can I use different wording for urgent low stock?</strong></p>
+<p style="margin:0 0 8px">Yes. The website form has an urgent threshold and an urgent text. When the sellable quantity reaches that tighter number, the urgent text is displayed instead of the regular one. The urgent text does not have to contain {qty}.</p>
+<p style="margin:10px 0 2px"><strong>What happens if the badge repeats the shop's stock sentence?</strong></p>
+<p style="margin:0 0 8px">If the badge text is the same as the availability sentence the shop already prints for that variant, the badge is skipped so the customer does not read the same sentence twice. Changing the badge wording brings it back.</p>
+<p style="margin:10px 0 2px"><strong>Does the threshold work per variant and per category?</strong></p>
+<p style="margin:0 0 8px">The quantity is always read per variant. Thresholds are set on the product, and a product with no value of its own inherits its public category (nearest category first, then parent categories) and then the website default.</p>
+<p style="margin:10px 0 2px"><strong>Why is no badge showing after I installed the module?</strong></p>
+<p style="margin:0 0 8px">No threshold is shipped by default. Set a positive threshold on the website, category or product, make sure the product is published and its stock is tracked, and confirm the variant's sellable quantity is above zero and at or below the threshold.</p>
 </div>
 
-<div style="font-size:22px;font-weight:700;margin:48px 0 4px">What it will not say</div>
-<table style="width:100%;border-collapse:collapse;font-size:14px;margin-top:10px"><tbody>
-<tr><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5;background:#faf7f8;font-weight:600;color:#524a4f;width:34%">Not tracked</td><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5">A service or a consumable that does not manage stock never carries a scarcity badge, whatever its category says.</td></tr>
-<tr><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5;background:#faf7f8;font-weight:600;color:#524a4f;width:34%">Above the threshold</td><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5">At the threshold the badge appears; one unit above it, nothing. There is no "almost low" state.</td></tr>
-<tr><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5;background:#faf7f8;font-weight:600;color:#524a4f;width:34%">Nothing left</td><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5">Zero is the out-of-stock line's business. "Only 0 left" is not a scarcity message, it is the sentence above it with a number.</td></tr>
-<tr><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5;background:#faf7f8;font-weight:600;color:#524a4f;width:34%">The same words twice</td><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5">If the configured badge would repeat the stock sentence word for word, it is dropped instead of printed twice.</td></tr>
-<tr><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5;background:#faf7f8;font-weight:600;color:#524a4f;width:34%">Threshold zero</td><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5">A site that sets no threshold gets no badge at all &mdash; no extra markup, no empty element on the page.</td></tr>
-</tbody></table>
+<h3 style="font-size:22px;font-weight:700;margin:36px 0 10px">Supported Editions</h3>
+<p style="font-size:14px;color:#3f3f3f;margin:8px 0">Community &amp; Enterprise &nbsp;|&nbsp; Odoo 17</p>
 
-<div style="font-size:22px;font-weight:700;margin:48px 0 4px">Technical details</div>
+<h3 style="font-size:22px;font-weight:700;margin:36px 0 10px">Technical Details</h3>
 <table style="width:100%;border-collapse:collapse;font-size:14px"><tbody>
-<tr><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5;background:#faf7f8;font-weight:600;color:#524a4f;width:34%">Depends on</td><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5">website_sale, website_sale_stock</td></tr>
-<tr><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5;background:#faf7f8;font-weight:600;color:#524a4f;width:34%">License</td><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5">OPL-1</td></tr>
-<tr><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5;background:#faf7f8;font-weight:600;color:#524a4f;width:34%">Quantity source</td><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5">The variant's <code>free_qty</code>, read through the ORM</td></tr>
-<tr><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5;background:#faf7f8;font-weight:600;color:#524a4f;width:34%">Configure</td><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5">Product form &#8250; Sales; Website &#8250; Configuration &#8250; Product Categories; Website &#8250; Configuration &#8250; Settings &#8250; Low Stock Badge</td></tr>
-<tr><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5;background:#faf7f8;font-weight:600;color:#524a4f;width:34%">Install</td><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5">Apps &#8594; Update Apps List &#8594; search &#8220;Low Stock Urgency&#8221; &#8594; Install</td></tr>
+<tr><td style="padding:9px 11px;border-bottom:1px solid #e7e3e5;background:#faf7f8;font-weight:600;color:#524a4f;width:32%">Depends on</td><td style="padding:9px 11px;border-bottom:1px solid #e7e3e5">website_sale, website_sale_stock</td></tr>
+<tr><td style="padding:9px 11px;border-bottom:1px solid #e7e3e5;background:#faf7f8;font-weight:600;color:#524a4f">License</td><td style="padding:9px 11px;border-bottom:1px solid #e7e3e5">OPL-1</td></tr>
+<tr><td style="padding:9px 11px;border-bottom:1px solid #e7e3e5;background:#faf7f8;font-weight:600;color:#524a4f">Quantity source</td><td style="padding:9px 11px;border-bottom:1px solid #e7e3e5">The variant's sellable (free) quantity</td></tr>
+<tr><td style="padding:9px 11px;border-bottom:1px solid #e7e3e5;background:#faf7f8;font-weight:600;color:#524a4f">Configure</td><td style="padding:9px 11px;border-bottom:1px solid #e7e3e5">Product form &#8250; Sales &#8250; Website Low Stock Badge; Website &#8250; Configuration &#8250; Product Categories; website form &#8250; Low Stock Badge</td></tr>
+<tr><td style="padding:9px 11px;border-bottom:1px solid #e7e3e5;background:#faf7f8;font-weight:600;color:#524a4f">Install</td><td style="padding:9px 11px;border-bottom:1px solid #e7e3e5">Apps &#8594; Update Apps List &#8594; search "Low Stock" &#8594; Install</td></tr>
 </tbody></table>
-<div style="border-top:1px solid #e7e3e5;margin-top:44px;padding-top:14px;font-size:12.5px;color:#8a8189">bs_low_stock_urgency &#183; ModForge</div>
+
+<h3 style="font-size:22px;font-weight:700;margin:36px 0 10px">Support</h3>
+<p style="font-size:14px;color:#3f3f3f;margin:8px 0">Questions about setup or configuration? Contact us through the Support button on this page and we will help you get the badge showing on your shop.</p>
+<div style="border-top:1px solid #e7e3e5;margin-top:32px;padding-top:12px;font-size:12.5px;color:#8a8189">bs_low_stock_urgency &#183; ModForge</div>
 </div>
